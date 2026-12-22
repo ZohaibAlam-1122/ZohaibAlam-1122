@@ -13,7 +13,7 @@
 
 - 💻 Frontend Web Developer  
 - 🎓 Student & Continuous Learner  
-- 🌱 Skilled in HTML, CSS, JavaScript, Bootstrap & React  
+- 🌱 Skilled in HTML, CSS, JavaScript.
 - 🎯 Currently learning Python  
 - 🔥 Future MERN Stack Developer  
 - 🤖 Future AI Engineer  
@@ -32,8 +32,6 @@
 - HTML  
 - CSS  
 - JavaScript  
-- Bootstrap  
-- React  
 
 </td>
 
